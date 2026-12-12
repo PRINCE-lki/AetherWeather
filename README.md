@@ -39,7 +39,11 @@ There are no accounts, no ads, no analytics and no API keys.
 
 ## 📥 Download
 
+[![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=aetherweather)
+
 Grab the latest APK from the **[Releases](../../releases)** page.
+
+[![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=aetherweather)
 
 | | |
 |---|---|
