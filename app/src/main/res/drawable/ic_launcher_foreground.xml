@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soft halo -->
+    <path
+        android:fillColor="#24FFD9A0"
+        android:pathData="M54,26a26,26 0 1,0 0.1,0z" />
+    <!-- sun -->
+    <path android:pathData="M54,27a17,17 0 1,0 0.1,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="41"
+                android:startY="24"
+                android:endX="69"
+                android:endY="46">
+                <item android:color="#FFE9B5" android:offset="0" />
+                <item android:color="#FFB45C" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- back cloud -->
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M31,78 C31,70 37,64 45,64 C48,55 56,49 65,49 C76,49 84,57 85,67 C91,68 96,73 96,79 L96,82 L31,82 Z" />
+    <!-- front cloud -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,84 C24,76 30,70 38,70 C41,62 49,56 58,56 C69,56 77,64 78,74 C84,75 89,80 89,86 L89,89 L24,89 Z" />
+</vector>

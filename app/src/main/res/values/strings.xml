@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Aether Weather</string>
+    <string name="app_tagline">Atmosphere, distilled.</string>
+    <string name="location_permission_title">Weather begins with where you are</string>
+    <string name="location_permission_body">Aether uses your location only to find your local forecast. It never leaves your device.</string>
+    <string name="use_my_location">Use my location</string>
+    <string name="search_city">Search for a city</string>
+    <string name="weather_attribution">Weather data by Open-Meteo</string>
+    <string name="notifications_channel_name">Weather updates</string>
+    <string name="notifications_channel_description">Periodic local weather summaries from Aether</string>
+    <string name="notifications_title">Aether Weather</string>
+</resources>
